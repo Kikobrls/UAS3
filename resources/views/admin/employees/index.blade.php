@@ -20,7 +20,6 @@
                     <thead>
                         <tr>
                             <th>ID</th>
-                            <th>Employee ID</th>
                             <th>Name</th>
                             <th>Position</th>
                             <th>Hire Date</th>

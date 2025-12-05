@@ -56,12 +56,7 @@
                             </div>
                         </div>
                         
-                        <div class="col-md-6">
-                            <div class="form-group">
-                                <label for="employee_id">Employee ID</label>
-                                <input type="text" class="form-control" 
-                                       id="employee_id" value="{{ $employee->employee_id }}" disabled>
-                            </div>
+
                             
                             <div class="form-group">
                                 <label for="position">Position</label>

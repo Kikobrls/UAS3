@@ -48,18 +48,7 @@
                             </span>
                         @enderror
                     </div>
-                    
-                    <div class="form-group">
-                        <label for="employee_id">Employee ID</label>
-                        <input type="text" name="employee_id" id="employee_id" 
-                               class="form-control @error('employee_id') is-invalid @enderror" 
-                               value="{{ old('employee_id', $employee->employee_id) }}" placeholder="Enter employee ID">
-                        @error('employee_id')
-                            <span class="invalid-feedback" role="alert">
-                                <strong>{{ $message }}</strong>
-                            </span>
-                        @enderror
-                    </div>
+
                     
                     <div class="form-group">
                         <label for="hire_date">Hire Date</label>

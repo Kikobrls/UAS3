@@ -21,10 +21,7 @@
                 <div class="row">
                     <div class="col-md-6">
                         <table class="table table-borderless">
-                            <tr>
-                                <th>Employee ID:</th>
-                                <td>{{ $employee->employee_id }}</td>
-                            </tr>
+                           
                             <tr>
                                 <th>Name:</th>
                                 <td>{{ $employee->user->name }}</td>
